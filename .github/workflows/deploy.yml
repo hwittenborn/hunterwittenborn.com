@@ -21,6 +21,7 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
+          hugo-version: '0.157.0'
           extended: true
       - name: Build site
         run: hugo --minify --baseURL 'https://hunterwittenborn.com'
